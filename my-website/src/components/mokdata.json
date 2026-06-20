@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Gokul ",
+      "email": "2000gokul@gmail.com",
+      "Salary": 50000
+    },
+    {
+      "id": 2,
+      "name": "Krishna",
+      "email": "2000Krishna@gmail.com",
+      "Salary": 60000
+    },
+    {
+      "id": 3,
+      "name": "Jeevan",
+      "email": "2000Jeevan@gmail.com",
+      "Salary": 55000
+    },
+    {
+      "id": 4,
+      "name": "Nayana",
+      "email": "2000Nayana@gmail.com",
+      "Salary": 65000
+    },
+    {
+      "id": 5,
+      "name": "Sindhu",
+      "email": "2000Sindhu@gmail.com",
+      "Salary": 20000
+    },
+    {
+      "id": 6,
+      "name": "Supriya",
+      "email": "2000Supriya@gmail.com",
+      "Salary": 80000
+    },
+    {
+      "id": 7,
+      "name": "Madhuri",
+      "email": "2000Madhuri@gmail.com",
+      "Salary": 60000
+    },
+    {
+      "id": 8,
+      "name": "Ganesh",
+      "email": "2000Ganesh@gmail.com",
+      "Salary": 90000
+    },
+    {
+      "id": 9,
+      "name": "Shiva",
+      "email": "2000Shiva@gmail.com",
+      "Salary": 40000
+    },
+    {
+      "id": 10,
+      "name": "Rahul",
+      "email": "2000Rahul@gmail.com",
+      "Salary": 90000
+    }
+  ]
+}
